@@ -22,7 +22,10 @@ class CategoriaService {
 
   Future<Categoria> actualizar(Categoria categoria) async {
     final r =
-        await _api.put('/categories/${categoria.id}', cuerpo: categoria.toJson())
+        await _api.put(
+              '/categories/${categoria.id}',
+              cuerpo: categoria.toJson(),
+            )
             as Map<String, dynamic>;
     return Categoria.fromJson(r['data'] as Map<String, dynamic>);
   }

@@ -115,8 +115,14 @@ class _HomeScreenState extends State<HomeScreen> {
         selectedIndex: _indice,
         onDestinationSelected: _seleccionar,
         destinations: const [
-          NavigationDestination(icon: Icon(Icons.list_alt), label: 'Movimientos'),
-          NavigationDestination(icon: Icon(Icons.category), label: 'Categorías'),
+          NavigationDestination(
+            icon: Icon(Icons.list_alt),
+            label: 'Movimientos',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.category),
+            label: 'Categorías',
+          ),
           NavigationDestination(icon: Icon(Icons.pie_chart), label: 'Resumen'),
           NavigationDestination(icon: Icon(Icons.star), label: 'Favoritos'),
         ],

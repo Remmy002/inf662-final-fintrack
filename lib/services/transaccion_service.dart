@@ -16,8 +16,9 @@ class TransaccionService {
     if (tipo != null) consulta['type'] = tipo;
     if (categoriaId != null) consulta['category_id'] = '$categoriaId';
 
-    final r = await _api.get('/transactions', consulta: consulta)
-        as Map<String, dynamic>;
+    final r =
+        await _api.get('/transactions', consulta: consulta)
+            as Map<String, dynamic>;
     return PaginaTransacciones.fromJson(r);
   }
 

@@ -29,7 +29,9 @@ class _CategoriasScreenState extends State<CategoriasScreen> {
     );
     if (!ok || !mounted) return;
 
-    final error = await context.read<CategoriaProvider>().eliminar(categoria.id);
+    final error = await context.read<CategoriaProvider>().eliminar(
+      categoria.id,
+    );
     if (!mounted) return;
     if (error != null) {
       mostrarMensaje(context, error);
@@ -44,7 +46,9 @@ class _CategoriasScreenState extends State<CategoriasScreen> {
   void _editar(Categoria categoria) {
     Navigator.push<bool>(
       context,
-      MaterialPageRoute(builder: (_) => CategoriaFormScreen(categoria: categoria)),
+      MaterialPageRoute(
+        builder: (_) => CategoriaFormScreen(categoria: categoria),
+      ),
     );
   }
 
@@ -72,7 +76,8 @@ class _CategoriasScreenState extends State<CategoriasScreen> {
                   height: 320,
                   child: EstadoVacio(
                     icono: Icons.category_outlined,
-                    mensaje: 'No tienes categorías.\nToca + para crear la primera.',
+                    mensaje:
+                        'No tienes categorías.\nToca + para crear la primera.',
                   ),
                 ),
               ],

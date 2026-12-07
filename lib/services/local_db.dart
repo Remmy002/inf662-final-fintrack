@@ -95,7 +95,10 @@ class LocalDb {
     );
   }
 
-  Future<void> quitarFavoritosDeCategoria(int usuarioId, int categoriaId) async {
+  Future<void> quitarFavoritosDeCategoria(
+    int usuarioId,
+    int categoriaId,
+  ) async {
     final db = await database;
     await db.delete(
       'favoritos',

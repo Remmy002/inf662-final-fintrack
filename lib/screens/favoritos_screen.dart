@@ -34,7 +34,8 @@ class FavoritosScreen extends StatelessWidget {
           onTap: () => Navigator.push(
             context,
             MaterialPageRoute(
-              builder: (_) => TransaccionDetalleScreen(transaccion: transaccion),
+              builder: (_) =>
+                  TransaccionDetalleScreen(transaccion: transaccion),
             ),
           ),
         );

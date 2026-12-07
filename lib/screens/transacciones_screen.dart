@@ -64,7 +64,8 @@ class _TransaccionesScreenState extends State<TransaccionesScreen> {
                     ChoiceChip(
                       label: const Text('Ingresos'),
                       selected: provider.tipo == Categoria.ingreso,
-                      onSelected: (_) => provider.cambiarTipo(Categoria.ingreso),
+                      onSelected: (_) =>
+                          provider.cambiarTipo(Categoria.ingreso),
                     ),
                     ChoiceChip(
                       label: const Text('Egresos'),
@@ -88,7 +89,8 @@ class _TransaccionesScreenState extends State<TransaccionesScreen> {
                 child: Text('Todas las categorías'),
               ),
               ...categorias.map(
-                (c) => DropdownMenuItem<int?>(value: c.id, child: Text(c.nombre)),
+                (c) =>
+                    DropdownMenuItem<int?>(value: c.id, child: Text(c.nombre)),
               ),
             ],
             onChanged: provider.cambiarCategoria,

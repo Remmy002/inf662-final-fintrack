@@ -11,8 +11,8 @@ class ResumenService {
     if (desde != null) consulta['from'] = desde;
     if (hasta != null) consulta['to'] = hasta;
 
-    final r = await _api.get('/summary', consulta: consulta)
-        as Map<String, dynamic>;
+    final r =
+        await _api.get('/summary', consulta: consulta) as Map<String, dynamic>;
     return Resumen.fromJson(r);
   }
 }

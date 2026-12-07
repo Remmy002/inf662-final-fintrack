@@ -91,8 +91,14 @@ class _CategoriaFormScreenState extends State<CategoriaFormScreen> {
                   border: OutlineInputBorder(),
                 ),
                 items: const [
-                  DropdownMenuItem(value: Categoria.ingreso, child: Text('Ingreso')),
-                  DropdownMenuItem(value: Categoria.egreso, child: Text('Egreso')),
+                  DropdownMenuItem(
+                    value: Categoria.ingreso,
+                    child: Text('Ingreso'),
+                  ),
+                  DropdownMenuItem(
+                    value: Categoria.egreso,
+                    child: Text('Egreso'),
+                  ),
                 ],
                 onChanged: (valor) => setState(() => _tipo = valor),
                 validator: (v) => v == null ? 'Selecciona un tipo' : null,

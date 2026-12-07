@@ -87,7 +87,9 @@ class _TransaccionDetalleScreenState extends State<TransaccionDetalleScreen> {
         title: const Text('Detalle'),
         actions: [
           IconButton(
-            icon: Icon(favoritos.esFavorito(t.id) ? Icons.star : Icons.star_border),
+            icon: Icon(
+              favoritos.esFavorito(t.id) ? Icons.star : Icons.star_border,
+            ),
             onPressed: () => favoritos.alternar(t),
           ),
           IconButton(icon: const Icon(Icons.edit), onPressed: _editar),
@@ -107,8 +109,11 @@ class _TransaccionDetalleScreenState extends State<TransaccionDetalleScreen> {
             ),
           ),
           const SizedBox(height: 24),
-          _fila(Icons.notes, 'Descripción',
-              t.descripcion.isEmpty ? 'Sin descripción' : t.descripcion),
+          _fila(
+            Icons.notes,
+            'Descripción',
+            t.descripcion.isEmpty ? 'Sin descripción' : t.descripcion,
+          ),
           _fila(Icons.category, 'Categoría', t.categoriaNombre),
           _fila(
             t.esIngreso ? Icons.trending_up : Icons.trending_down,

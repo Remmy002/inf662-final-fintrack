@@ -1,0 +1,17 @@
+[33m2d00529[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m docs: README con endpoints, arquitectura e instrucciones y enlace a la API
+[33m6bdc5dd[m docs: agrega capturas de pantalla de la aplicacion
+[33mab7f8ab[m feat: navegacion principal y MultiProvider
+[33mabff440[m feat(screens): resumen financiero y favoritos
+[33m712c9a6[m feat(screens): CRUD de categorias y limpieza de favoritos al eliminar
+[33m5dd940e[m feat(screens): lista con filtros, detalle y formulario de movimientos
+[33m4dac969[m feat(screens): login y registro con validacion
+[33m6fa06fb[m feat(widgets): estados vacio y error, dialogos y tarjeta de movimiento
+[33mb4580d3[m feat(providers): FavoritoProvider sobre SQLite
+[33m71a743d[m feat(providers): categorias, transacciones con paginacion y resumen
+[33m97a35d8[m feat(providers): AuthProvider con sesion persistente
+[33md4f21fc[m feat(sqlite): base local para sesion y favoritos
+[33md24ba99[m feat(services): servicios de auth, categorias, transacciones y resumen
+[33ma4ae367[m feat(services): cliente HTTP con token y manejo de errores de red y servidor
+[33mf30c237[m feat(models): Usuario, Categoria, Transaccion, Resumen y pagina con fromJson y toJson
+[33m1b06cc9[m feat(config): URL base de la API en un solo lugar y utilidades de formato
+[33m75738de[m chore: proyecto Flutter base con provider, http, sqflite y path

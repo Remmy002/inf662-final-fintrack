@@ -62,7 +62,10 @@ class AuthProvider extends ChangeNotifier {
       _api.token = sesion.token;
       _usuario = sesion.usuario;
       await _local.guardarAjuste('token', sesion.token);
-      await _local.guardarAjuste('usuario', jsonEncode(sesion.usuario.toJson()));
+      await _local.guardarAjuste(
+        'usuario',
+        jsonEncode(sesion.usuario.toJson()),
+      );
       return null;
     } on ApiException catch (e) {
       return e.mensaje;

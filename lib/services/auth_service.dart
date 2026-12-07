@@ -23,7 +23,11 @@ class AuthService {
     return _sesion(r);
   }
 
-  Future<Sesion> registrar(String nombre, String correo, String password) async {
+  Future<Sesion> registrar(
+    String nombre,
+    String correo,
+    String password,
+  ) async {
     final r =
         await _api.post(
               '/register',

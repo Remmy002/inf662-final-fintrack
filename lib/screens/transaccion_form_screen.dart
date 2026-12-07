@@ -31,7 +31,9 @@ class _TransaccionFormScreenState extends State<TransaccionFormScreen> {
   void initState() {
     super.initState();
     final t = widget.transaccion;
-    _montoCtrl = TextEditingController(text: t == null ? '' : t.monto.toString());
+    _montoCtrl = TextEditingController(
+      text: t == null ? '' : t.monto.toString(),
+    );
     _descripcionCtrl = TextEditingController(text: t?.descripcion ?? '');
     _categoriaId = t?.categoriaId;
     _fecha = t == null ? DateTime.now() : DateTime.parse(t.fecha);
@@ -72,7 +74,9 @@ class _TransaccionFormScreenState extends State<TransaccionFormScreen> {
     );
 
     setState(() => _guardando = true);
-    final error = await context.read<TransaccionProvider>().guardar(transaccion);
+    final error = await context.read<TransaccionProvider>().guardar(
+      transaccion,
+    );
     if (!mounted) return;
     setState(() => _guardando = false);
 
@@ -131,7 +135,9 @@ class _TransaccionFormScreenState extends State<TransaccionFormScreen> {
               const SizedBox(height: 12),
               TextFormField(
                 controller: _montoCtrl,
-                keyboardType: const TextInputType.numberWithOptions(decimal: true),
+                keyboardType: const TextInputType.numberWithOptions(
+                  decimal: true,
+                ),
                 decoration: const InputDecoration(
                   labelText: 'Monto (Bs)',
                   border: OutlineInputBorder(),

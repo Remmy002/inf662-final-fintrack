@@ -26,5 +26,9 @@ class Categoria {
     );
   }
 
-  Map<String, dynamic> toJson() => {'name': nombre, 'type': tipo, 'color': color};
+  Map<String, dynamic> toJson() => {
+    'name': nombre,
+    'type': tipo,
+    'color': color,
+  };
 }
